@@ -1,0 +1,11 @@
+const tags = new Set(["ai", "js", "ai", "web"]);
+tags.add("js");
+console.log(tags, tags.size, tags.has("web"));
+tags.delete("web");
+console.log([...new Set([3, 1, 3, 2, 1])]);
+const a = new Set([1, 2, 3]);
+const b = new Set([2, 3, 4]);
+console.log(a.union(b), a.intersection(b));
+console.log(a.difference(b), a.symmetricDifference(b));
+console.log(new Set([2, 3]).isSubsetOf(a), a.isSupersetOf(new Set([1])));
+console.log(a.isDisjointFrom(new Set([9])));

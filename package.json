@@ -1,0 +1,11 @@
+{
+  "name": "hassanailabs-js-ai-beginners",
+  "version": "1.0.0",
+  "description": "Exercises for the free course JavaScript for AI: Beginner",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node exercises/check-all.js"
+  },
+  "engines": { "node": ">=22" }
+}

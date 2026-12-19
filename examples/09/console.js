@@ -1,0 +1,11 @@
+console.error("Something failed");
+console.warn("Careful: low battery");
+console.info("Just so you know");
+console.table([{ name: "Ana", score: 10 }, { name: "Ben", score: 7 }]);
+console.dir({ a: { b: { c: 1 } } }, { depth: 0 });
+console.group("Order 17");
+console.log("2 items");
+console.groupEnd();
+console.count("click");
+console.count("click");
+console.assert(1 === 2, "1 is not 2");
