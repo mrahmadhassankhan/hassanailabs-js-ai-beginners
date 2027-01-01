@@ -23,7 +23,9 @@ export async function output(checkUrl, args = [], input) {
   const target = targetOf(checkUrl);
   if (!process.env.NODE_TEST_CONTEXT) return report(checkUrl, target);
   const r = spawnSync(process.execPath, [target, ...args], { encoding: "utf8", input, timeout: 20000 });
-  return { out: r.stdout, err: r.stderr, code: r.status };
+  // A terminal can make node colour printed numbers. Remove the colour codes before comparing.
+  const plain = (t) => t.replace(/\u001b\[[0-9;]*m/g, "");
+  return { out: plain(r.stdout), err: plain(r.stderr), code: r.status };
 }
 
 async function report(checkUrl, target) {
