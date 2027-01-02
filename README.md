@@ -62,3 +62,5 @@ enough for this whole course.
 
 The capstone covers 223 of 518 topics in the full JavaScript list. The free courses **JavaScript for AI: Intermediate**
 and **JavaScript for AI: Expert** cover the rest, and move your chatbot to the web.
+
+I am learning branches and pull requests.
